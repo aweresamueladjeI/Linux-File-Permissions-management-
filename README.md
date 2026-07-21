@@ -1,4 +1,4 @@
-# linux-file-permissions-management-
+# linux file permissions management-
 ## Overview 
 This project demonstrates how linux file permissions can be inspected and modified using standard linux commands. Proper permission management is a fundamental cybersecurity practice because it helps prevent unauthorized access while ensuring authorized users can securely access files and directories. 
 This project was completed as part of my hands-on linux security training in the Google Cybersecurity Professional Certificate.
@@ -33,7 +33,7 @@ ___
 
 ### Modify hidden file permissions 
 ```bash
-chmod u=rw, g=r, o= .project_x.txt
+chmod u=rw,g=r,o= .project_x.txt 
 
 Sets:
 - Owner: Read & Write
@@ -52,7 +52,7 @@ ___
 ## Linux Permission Example 
 Example permission string:
 ```
--rw-rw-r--
+-rw-rw-r--   
 ```
 Meaning:
 
@@ -100,7 +100,7 @@ ___
 **Author**
 
 Samuel Awere 
-Aspiring Cloud Security Engineer | IAM Analyst |
+Computer Science Student | Aspiring Cloud Security Engineer | IAM Analyst | Google Cybersecurity Professional 
 
 
  
